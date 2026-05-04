@@ -1,0 +1,54 @@
+/* Stil pentru cardurile albe din pagină */
+.auth-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.auth-card h3 {
+    color: #0A3D62; /* Navy din designul tău */
+    margin-bottom: 20px;
+    font-family: 'Rawwatan', sans-serif;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.auth-card input, 
+.auth-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.navy-button {
+    background-color: #0A3D62;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.navy-button:hover {
+    background-color: #084B8A;
+}

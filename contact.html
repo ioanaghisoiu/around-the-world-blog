@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="https://fonts.cdnfonts.com/css/rawwatan" rel="stylesheet">
+   <link rel="stylesheet" href="./css/travel.css">
+   <link rel="stylesheet" href="./css/contact_style.css">
+   <title>Contact - My favorite places</title>
+</head>
+<body>
+   <header class="blog-header"  id="main-header">
+      <div class="logo">
+         <h1>My favorite places</h1>
+      </div>
+      <ul class="menu">
+         <li><a href="./home.html">Home</a></li>
+         <li class="dropdown">
+            <a href="./seaside.html">Seaside🐳</a>
+            <ul class="dropdown-menu">
+               <li><a href="./cipru.html">Cyprus, Paphos</a></li>
+               <li><a href="./greece.html">Greece, Thassos</a></li>
+            </ul>
+         </li>
+         <li class="dropdown">
+            <a href="./summits.html">Summits🗻</a>
+            <ul class="dropdown-menu">
+               <li><a href="./cozia.html">Vâlcea, Vârful Cozia</a></li>
+               <li><a href="./cheia.html">Vâlcea, Cheia</a></li>
+            </ul>
+         </li>
+         <li><a href="./aboutme.html">About Me🎈</a></li>
+         <li><a href="./contact.html">Contact</a></li>
+      </ul>
+   </header>
+
+   <main class="container">
+      <section class="auth-card" id="login-section">
+         <h3>Login</h3>
+         <div id="login-inputs">
+            <div class="form-group">
+               <label>Email:</label>
+               <input type="email" id="user-email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+               <label>Password:</label>
+               <input type="password" id="user-pass" placeholder="Enter your password">
+            </div>
+            <button id="btn-login" class="navy-button">Login</button>
+         </div>
+         
+         <div id="welcome-message" style="display:none">
+            <p id="display-name"></p>
+            <button id="btn-logout" class="navy-button" style="background:#555">Logout</button>
+         </div>
+      </section>
+
+      <section class="auth-card">
+         <h3>Don't forget to tell me about your travel!</h3>
+         <div class="form-group">
+            <textarea id="travel-text" rows="5" placeholder="Your story..."></textarea>
+         </div>
+         <button id="btn-send" class="navy-button">Send</button>
+      </section>
+   </main>
+
+   <footer class="footer">
+      <p class="footer-text">enjoy my blog!❤️</p>
+   </footer>
+
+   <script src="./javascript/contact.js"></script>
+</body>
+</html>
